@@ -1,4 +1,8 @@
 # 2017
+## 29 de Noviembre de 2017
+
+Se ha comenzado con el análisis del sistema y corrección de errores para la adaptación de la cámara al sistema de sujeción.
+
 ## 24 de Noviembre de 2017
 
 Migración del Cuaderno de Bitácora de Asroboturret al repositiorio de GitHub.
