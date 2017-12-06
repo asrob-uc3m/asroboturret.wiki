@@ -1,4 +1,7 @@
 # 2017
+## 5 de Diciembrede 2017
+
+Se ha planteado la sujeción de la cámara al modelo de soporte.
 ## 29 de Noviembre de 2017
 
 Se ha comenzado con el análisis del sistema y corrección de errores para la adaptación de la cámara al sistema de sujeción.
