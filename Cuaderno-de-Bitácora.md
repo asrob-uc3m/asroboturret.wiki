@@ -1,5 +1,5 @@
 # 2017
-## 5 de Diciembrede 2017
+## 5 de Diciembre de 2017
 
 Se ha planteado la sujeción de la cámara al modelo de soporte.
 ## 29 de Noviembre de 2017
